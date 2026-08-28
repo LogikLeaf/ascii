@@ -4,7 +4,7 @@ _This sounds like the title of a TED talk, doesn't it?_
 
 # About the Project
 
-This project was a fun challenge we built as a team of two in 2019.
+This project was a fun challenge we built as a team of two in 2021 with Richard Legrand.
 
 It is a small interactive C++ application that runs directly in the Windows console and uses ASCII characters for its entire visual output.
 
