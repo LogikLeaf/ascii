@@ -1,4 +1,4 @@
-# ASCII: Asteroids - Space Constellations and Introverse Implications
+# A:SCII — Asteroids: Space Constellations and Introverse Implications
 
 _This sounds like the title of a TED talk, doesn't it?_
 
